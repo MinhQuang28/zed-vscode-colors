@@ -1,0 +1,141 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "VS Code Dark Plus Soft Clear",
+  "author": "Quang",
+  "themes": [
+    {
+      "name": "VS Code Dark Plus Soft Clear",
+      "appearance": "dark",
+      "style": {
+        "background": "#1E1E1E",
+        "foreground": "#D4D4D4",
+
+        "text": "#D4D4D4",
+        "text.muted": "#9DA5B4",
+        "text.placeholder": "#6A6A6A",
+        "text.accent": "#FFFFFF",
+        "text.warning": "#1E1E1E",
+
+        "icon": "#C5C5C5",
+        "icon.muted": "#858585",
+        "icon.accent": "#3794FF",
+
+        "accent": "#0078D4",
+
+        "accents": [
+          "#0078D48C",
+          "#3794FF8C",
+          "#569CD68C",
+          "#4EC9B08C",
+          "#C586C08C",
+          "#CE91788C",
+          "#DCDCAA8C"
+        ],
+
+        "players": [
+          {
+            "cursor": "#AEAFAD",
+            "background": "#0078D4",
+            "selection": "#264F78"
+          }
+        ],
+
+        "surface.background": "#252526",
+        "panel.background": "#252526",
+        "panel.focused_border": "#3794FF",
+
+        "editor.background": "#1E1E1E",
+        "editor.foreground": "#D4D4D4",
+        "editor.active_line.background": "#2A2A2A",
+        "editor.selection.background": "#264F78",
+        "editor.line_number": "#858585",
+        "editor.active_line_number": "#C6C6C6",
+        "editor.indent_guide": "#404040",
+        "editor.active_indent_guide": "#707070",
+
+        "editor.document_highlight.read_background": "#3A3D41",
+        "editor.document_highlight.write_background": "#3A3D41",
+
+        "search.match_background": "#613214",
+
+        "terminal.background": "#1E1E1E",
+        "terminal.foreground": "#D4D4D4",
+
+        "border": "#3C3C3C",
+        "border.variant": "#2D2D2D",
+        "border.focused": "#3794FF",
+
+        "element.background": "#252526",
+        "element.hover": "#2A2D2E",
+        "element.active": "#37373D",
+        "element.selected": "#37373D",
+
+        "scrollbar.thumb.background": "#4E4E4E",
+        "scrollbar.thumb.hover_background": "#5A5A5A",
+
+        "status_bar.background": "#181818",
+        "status_bar.foreground": "#CCCCCC",
+
+        "title_bar.background": "#3C3C3C",
+        "title_bar.inactive_background": "#323233",
+
+        "toolbar.background": "#252526",
+
+        "tab_bar.background": "#252526",
+        "tab.active_background": "#1E1E1E",
+        "tab.inactive_background": "#2D2D2D",
+
+        "warning": "#CCA700",
+        "warning.background": "#352A05",
+        "warning.border": "#CCA700",
+
+        "error": "#F48771",
+        "error.background": "#3A1D1D",
+        "error.border": "#F48771",
+
+        "success": "#89D185",
+        "success.background": "#1E3A24",
+        "success.border": "#89D185",
+
+        "syntax": {
+          "comment": { "color": "#6A9955", "font_style": "italic" },
+          "comment.doc": { "color": "#6A9955", "font_style": "italic" },
+
+          "keyword": { "color": "#C586C0" },
+
+          "string": { "color": "#CE9178" },
+          "string.escape": { "color": "#D7BA7D" },
+          "string.regex": { "color": "#D16969" },
+
+          "number": { "color": "#B5CEA8" },
+          "boolean": { "color": "#569CD6" },
+          "constant": { "color": "#4FC1FF" },
+
+          "function": { "color": "#DCDCAA" },
+          "function.method": { "color": "#DCDCAA" },
+
+          "type": { "color": "#4EC9B0" },
+          "constructor": { "color": "#4EC9B0" },
+
+          "variable": { "color": "#5BA8E8" },
+          "variable.special": { "color": "#569CD6" },
+          "property": { "color": "#9CDCFE" },
+
+          "tag": { "color": "#4EC9B0" },
+          "attribute": { "color": "#9CDCFE" },
+
+          "operator": { "color": "#D4D4D4" },
+          "punctuation": { "color": "#D4D4D4" },
+          "punctuation.bracket": { "color": "#D4D4D4" },
+          "punctuation.delimiter": { "color": "#D4D4D4" },
+          "punctuation.special": { "color": "#569CD6" },
+
+          "emphasis": { "font_style": "italic" },
+          "strong": { "font_weight": 600 },
+          "link_text": { "color": "#569CD6" },
+          "link_uri": { "color": "#CE9178" }
+        }
+      }
+    }
+  ]
+}

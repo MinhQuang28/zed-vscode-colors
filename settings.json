@@ -1,0 +1,106 @@
+{
+  "scrollbar": {
+    "axes": {
+      "horizontal": false,
+      "vertical": true,
+    },
+  },
+  "horizontal_scroll_margin": 2.0,
+  "sticky_scroll": {
+    "enabled": true,
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "close_position": "right",
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": true,
+    },
+  },
+  "mouse_wheel_zoom": false,
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "base_keymap": "VSCode",
+  "preview_tabs": {
+    "enable_keep_preview_on_code_navigation": false,
+    "enabled": false,
+  },
+  "linked_edits": true,
+
+  // Hiện icon 💡 quick fix trên dòng có code action (giống VSCode)
+  "inline_code_actions": true,
+
+  // Tự format + ESLint auto-fix khi lưu (giống VSCode)
+  "format_on_save": "on",
+  "code_actions_on_format": {
+    "source.fixAll.eslint": true,
+  },
+  "indent_guides": {
+    "enabled": false,
+  },
+  "restore_on_startup": "launchpad",
+  "status_bar": {
+    "active_encoding_button": "non_utf8",
+  },
+  "disable_ai": false,
+  "agent_servers": {},
+  "agent": {
+    "enable_feedback": true,
+    "sidebar_side": "left",
+    "tool_permissions": {
+      "default": "confirm",
+      "tools": {},
+    },
+    "favorite_models": [],
+    "new_thread_location": "local_project",
+    "model_parameters": [],
+  },
+  "agent_buffer_font_size": 15.0,
+
+  // ── Code font (khớp VSCode: JetBrains Mono 14, lineHeight 30px) ──
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_fallbacks": ["Menlo", "monospace"],
+  "buffer_font_size": 14.0,
+  "buffer_font_weight": 400,
+  "buffer_line_height": {
+    "custom": 2.14
+  },
+
+  // ── UI font ──
+  "ui_font_family": ".SystemUIFont",
+  "ui_font_size": 16,
+  "ui_font_weight": 400,
+
+  "terminal": {
+    "scrollbar": {
+      "show": "auto",
+    },
+    "font_size": 13.0,
+    "font_family": "JetBrains Mono",
+    "line_height": "comfortable",
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "VSCode Icons for Zed (Light)",
+  },
+  "project_panel": {
+    "scrollbar": {
+      "horizontal_scroll": true,
+    },
+    "auto_fold_dirs": false,
+    "dock": "left",
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "VS Code Dark Plus Soft Clear",
+  },
+  // Màu syntax đặt trực tiếp trong file theme; chỉ để gutter trong suốt
+  "experimental.theme_overrides": {
+    "editor.gutter.background": "#00000000",
+  },
+}
